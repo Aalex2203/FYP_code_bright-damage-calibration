@@ -1,0 +1,12 @@
+﻿event,identity,temperature,improved
+bata-explosion,0.026,0.009,TRUE
+beirut-explosion,0.107,0.03,TRUE
+congo-volcano,0.001,0.035,FALSE
+haiti-earthquake,0.091,0.064,TRUE
+hawaii-wildfire,0.041,0.03,TRUE
+la_palma-volcano,0.049,0.02,TRUE
+libya-flood,0.078,0.032,TRUE
+marshall-wildfire,0.022,0.017,TRUE
+morocco-earthquake,0.003,0.018,FALSE
+noto-earthquake,0.041,0.018,TRUE
+turkey-earthquake,0.055,0.031,TRUE

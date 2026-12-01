@@ -1,0 +1,5 @@
+﻿method,ece,nll,brier,cwece_damaged,ece_damage_combined,ece_CI
+identity,0.047,0.31,0.133,0.011,0.015,0.044–0.05
+temperature,0.028,0.243,0.124,0.015,0.016,0.025–0.03
+classwise,0.028,0.251,0.125,0.014,0.016,0.026–0.03
+vector,0.028,0.254,0.126,0.011,0.017,0.026–0.031
