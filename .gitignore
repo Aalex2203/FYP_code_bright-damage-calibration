@@ -1,0 +1,25 @@
+# Data and model weights (too large; licence restrictions)
+data/
+*.pth
+*.pt
+*.ckpt
+*.zip
+*.tif
+*.tiff
+
+# Large intermediate outputs (check sizes before committing; GitHub rejects files over 100 MB)
+*.npz
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
