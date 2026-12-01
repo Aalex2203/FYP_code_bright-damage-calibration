@@ -1,0 +1,3 @@
+[submodule "external/BRIGHT"]
+	path = external/BRIGHT
+	url = https://github.com/ChenHongruixuan/BRIGHT
